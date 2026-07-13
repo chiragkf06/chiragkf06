@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **chiragkf.06@gmail.com** For Collaboration/Project or Anyt
 
 - 🔭 **I’m currently working on:** GSSoC 26
 - 🌱 **I’m currently learning:** Android Development
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- ⚡ **Fun fact:** I Love Tech and Tech Love's Me
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chirag-fofandi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chiragkf.06@gmail.com) 
